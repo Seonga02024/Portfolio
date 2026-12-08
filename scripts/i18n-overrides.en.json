@@ -17,6 +17,12 @@
     "실": "Sil"
   },
   "home": {
+    "Cami English 상황별 영어 학습 홈 화면": "Cami English scenario-based learning home screen",
+    "Cami English · 케미 영어": "Cami English",
+    "상황 대화 8턴을 듣고 직접 말하며 익히는 영어 학습 앱. 온디바이스 Parakeet STT와 WER 기반 채점으로 발화를 평가하고, 쓰기·복습·미니게임까지 하나의 학습 흐름으로 연결했습니다.": "An English learning app built around eight-turn scenario conversations. It evaluates speech with on-device Parakeet STT and WER-based scoring, then connects writing, review, and mini-games in one learning flow.",
+    "독립 Match3 퍼즐 게임 메인 화면": "Standalone Match3 puzzle game main screen",
+    "Match3 · 독립 퍼즐 게임": "Match3 · Standalone Puzzle Game",
+    "실벗 미니게임과 별개로 개발한 독립 Match3 프로젝트. 퍼즐 코어를 리팩터링하고 출석·일일 퀘스트·보상·리더보드를 UGS와 연결해 반복 플레이가 가능한 서비스형 구조로 확장했습니다.": "A standalone Match3 project developed separately from the Silbot mini-game. I refactored the puzzle core and connected attendance, daily quests, rewards, and leaderboards to UGS to create a replayable live-service structure.",
     "AI 코딩 도구로 아이디어를 구현한 개인 프로젝트입니다. 필요한 기능을 정의하고 결과물을 검토·개선했으며, 코드 생성과 수정에는 AI를 활용했습니다.": "Personal projects brought to life with AI coding tools. I defined the required features and reviewed and refined the results, while AI generated and revised the code.",
     "// 안전교육 · 포인트 앤 클릭 · 웹 게임": "// Safety Education · Point-and-Click · Web Game",
     "180초 안에 주방·캠핑장·보일러실의 위험요소를 찾고 올바른 대응을 선택하는 가스안전 교육 게임입니다. 배경 원화는 생성형 AI로 제작했습니다.": "A gas safety game in which players identify hazards in a kitchen, campsite, and boiler room and choose the correct responses within 180 seconds. The background artwork was created with generative AI.",
